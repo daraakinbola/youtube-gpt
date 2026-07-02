@@ -1,0 +1,23 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Env / secrets
+.env
+backend/.env
+
+# Runtime data (downloads, frames, clips, chroma index)
+backend/data/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Local planning docs (application strategy — not for the public repo)
+*.docx
+
